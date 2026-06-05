@@ -38,16 +38,17 @@ main{
     color: #106EFD;
     font-weight: bold;
 }
-input.form-control {
+input.disparitre {
     border: none !important;
     box-shadow: none !important;
     background: transparent !important;
 }
 
-input.form-control:focus {
+input.disparitre:focus {
     border: none !important;
     box-shadow: none !important;
 }
+
 
 #factureTab .nav-link{
     padding: 10px 20px;
@@ -86,6 +87,20 @@ tr, td, th{
 .table-responsive {
     -ms-overflow-style: none;
     scrollbar-width: none;
+}
+.text-primary1{
+    color: #1273BC !important;
+  
+}
+.primary{
+    background-color: #1273BC !important;
+}
+.couleur-compte{
+    background-color: #E0E6ED;
+    min-height: 100vh;
+}
+.border-style{
+border: 2px dashed #000;
 }
 @media (min-width:992px){
 

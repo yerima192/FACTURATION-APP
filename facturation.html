@@ -9,6 +9,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+ 
 </head>
 
 <body>
@@ -231,10 +232,13 @@
 
                     </ul>
                 </nav>
+                <div class="tab-content">
               <div class="tab-pane fade show active" id="factures">
                     <div class="d-flex justify-content-end gap-4">
-                        <button type="button" class="btn btn-secondary bg-transparent text-primary border-primary"> <i
+                       <a href="./nouvelle-fature.html" class="text-decoration-none">
+                         <button type="button" class="btn btn-secondary bg-transparent text-primary border-primary"> <i
                                 class="bi bi-plus me-2"></i>Nouvelle facture</button>
+                       </a>
                         <button type="button" class="btn btn-secondary" style="background-color: #253258;"> <i
                                 class="bi bi-database-fill-check me-2"></i>Automatiser</button>
                     </div>
@@ -291,7 +295,7 @@
                                 <div class="bg-white rounded-2 p-2 d-flex align-items-center gap-2 h-100 shadow-sm">
                                     <i class="bi bi-search"></i>
                                     <input type="text" placeholder="Rechercher par numéro, titre, client..."
-                                        class="form-control border-0 shadow-none">
+                                        class="form-control border-0 shadow-none disparitre">
                                 </div>
                             </div>
 
@@ -306,7 +310,7 @@
 
                         </div>
                     </div>
-                    <div class="bg-white p-3 rounded-3 shadow-sm mt-3 tab-pane fade show active" id="factures">
+                    <div class="bg-white p-3 rounded-3 shadow-sm mt-3  ">
                         <div class="table-responsive">
                             <table class="table  align-middle mb-0">
 
@@ -514,7 +518,7 @@
                                     <div class=" shadow-lg bg-white p-3 rounded-3 mt-4">
                                         <div class="d-flex justify-content-between py-3 text-center">
                                             <div>
-                                                <img src="" alt="">
+                                                <h1 class="text-primary1" >LOGO</h1>
                                             </div>
                                             <div>
                                                 <h5 class="text-primary fw-bold">Facture</h5>
@@ -623,63 +627,654 @@
                     </div>
                 </div>
 
-            </div>
+            
 
             <!-- listes des avoirs -->
 
             <div class="tab-pane fade" id="avoirs">
-                <div class="alert alert-info mt-3">
-                    Liste des avoirs
-                </div>
+               
             </div>
+
+
+
+
 
 
             <!-- listes des devis -->
             <div class="tab-pane fade" id="devis">
-                <div class="alert alert-info mt-3">
-                    Liste des devis
+
+
+                <div class=" mt-3">
+                          <div class="d-flex justify-content-end gap-4">
+                              <a href="./nouvelle-fature.html" class="text-decoration-none">
+                                  <button type="button" class="btn btn-secondary bg-transparent text-primary border-primary"> <i
+                                    class="bi bi-plus me-2"></i>Nouvelle facture</button>
+                                </a>
+                                <a href="./acompte.html" class="text-decoration-none">
+                                  <button type="button" class="btn btn-secondary bg-transparent text-primary border-primary"> <i
+                                         class="bi bi-plus me-2"></i>Creer un acompte</button>
+                                </a>
+                        <button type="button" class="btn btn-secondary" style="background-color: #253258;"> <i
+                                class="bi bi-database-fill-check me-2"></i>Automatiser</button>
+                    </div>
+                    <div class="row mt-3 gap-3 g-2  w-100 justify-content-center">
+                        <div class="col-lg col-12 border bg-white rounded-3 shadow-sm">
+                            <div class="p-2">
+                                <small>Payé</small>
+                                <p class="position-relative fs-4 fw-bold mb-0">100 000 FCA <small
+                                        class="position-absolute ">HT</small class="position-absolute"></p>
+                                <p class="position-relative ">100 000 FCA <small class="position-absolute ">HT</small
+                                        class="position-absolute"></p>
+                            </div>
+
+
+                        </div>
+
+                        <div class="col-lg col-12 border bg-white rounded-3 shadow-sm">
+                            <div class="p-2">
+                                <small>En attente</small>
+                                <p class="position-relative fs-4 fw-bold mb-0">110 000 FCA <small
+                                        class="position-absolute ">HT</small class="position-absolute"></p>
+                                <p class="position-relative ">130 000 FCA <small class="position-absolute ">HT</small
+                                        class="position-absolute"></p>
+                            </div>
+
+
+                        </div>
+
+                        <div class="col-lg col-12 border bg-white rounded-3 shadow-sm">
+                            <div class="p-2">
+                                <small>En retard</small>
+                                <p class="position-relative fs-4 fw-bold mb-0">130 000 FCA <small
+                                        class="position-absolute ">HT</small class="position-absolute"></p>
+                                <p class="position-relative ">134 000 FCA <small class="position-absolute ">HT</small
+                                        class="position-absolute"></p>
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+                    <div class=" mt-2">
+                        <div class="row g-3">
+
+                            <div class="col-12 col-md-3">
+                                <div class="bg-white rounded-2 p-2 d-flex align-items-center gap-2 h-100 shadow-sm">
+                                    <i class="bi bi-calendar"></i>
+                                    <span>Filtre par date</span>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <div class="bg-white rounded-2 p-2 d-flex align-items-center gap-2 h-100 shadow-sm">
+                                    <i class="bi bi-search"></i>
+                                    <input type="text" placeholder="Rechercher par numéro, titre, client..."
+                                        class="form-control border-0 shadow-none disparitre">
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-3">
+                                <div
+                                    class="bg-white rounded-2 p-2 d-flex align-items-center gap-2 h-100 d-lg-flex justify-content-between shadow-sm">
+                                    <i class="bi bi-person-square"> Clients</i>
+                                    <i class="bi bi-chevron-down"></i>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="bg-white p-3 rounded-3 shadow-sm mt-3" >
+                        <div class="table-responsive">
+                            <table class="table  align-middle mb-0">
+
+                                <thead class="table-light">
+                                    <tr class="ligne-facture" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasRight" style="cursor:pointer;">
+                                        <th>Désignation</th>
+                                        <th>Statut</th>
+                                        <th>Montant HT</th>
+                                        <th>Montant TTC</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <tr class="ligne-facture" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasRight" style="cursor:pointer;">
+                                        <td class="d-flex flex-column">
+                                            <span> F-2023-0112</span>
+                                            <small class="text-primary"> John Doe</small>
+                                            <span> <i class="bi bi-alarm"></i>13 mars 2023 <i
+                                                    class="bi bi-calendar-event ms-2"></i>13 mars 2023</span>
+                                        </td>
+                                        <td>
+                                            <span
+                                                class="badge bg-primary bg-opacity-50 text-primary p-2">Finalisé</span>
+                                        </td>
+                                        <td>
+                                            <span class="">
+                                                10 000,00 fcfa
+                                            </span>
+                                        </td>
+                                        <td>11 50 000 FCFA</td>
+
+
+                                    </tr>
+                                    <tr class="ligne-facture" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasRight" style="cursor:pointer;">
+                                        <td class="d-flex flex-column">
+                                            <span> F-2023-0112</span>
+                                            <small class="text-primary"> John Doe</small>
+                                            <span> <i class="bi bi-alarm"></i>13 mars 2023 <i
+                                                    class="bi bi-calendar-event ms-2"></i>13 mars 2023</span>
+                                        </td>
+                                        <td>
+                                            <span
+                                                class="badge bg-primary bg-opacity-50 text-primary p-2">Finalisé</span>
+                                        </td>
+                                        <td>
+                                            <span class="">
+                                                10 000,00 fcfa
+                                            </span>
+                                        </td>
+                                        <td>11 50 000 FCFA</td>
+
+
+                                    </tr>
+                                    <tr class="ligne-facture" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasRight" style="cursor:pointer;">
+                                        <td class="d-flex flex-column">
+                                            <span> F-2023-0112</span>
+                                            <small class="text-primary"> John Doe</small>
+                                            <span> <i class="bi bi-alarm"></i>13 mars 2023 <i
+                                                    class="bi bi-calendar-event ms-2"></i>13 mars 2023</span>
+                                        </td>
+                                        <td>
+                                            <span
+                                                class="badge bg-primary bg-opacity-50 text-primary p-2">Finalisé</span>
+                                        </td>
+                                        <td>
+                                            <span class="">
+                                                10 000,00 fcfa
+                                            </span>
+                                        </td>
+                                        <td>11 50 000 FCFA</td>
+
+
+                                    </tr>
+                                    <tr class="ligne-facture" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasRight" style="cursor:pointer;">
+                                        <td class="d-flex flex-column">
+                                            <span> F-2023-0112</span>
+                                            <small class="text-primary"> John Doe</small>
+                                            <span> <i class="bi bi-alarm"></i>13 mars 2023 <i
+                                                    class="bi bi-calendar-event ms-2"></i>13 mars 2023</span>
+                                        </td>
+                                        <td>
+                                            <span
+                                                class="badge bg-primary bg-opacity-50 text-primary p-2">Finalisé</span>
+                                        </td>
+                                        <td>
+                                            <span class="">
+                                                10 000,00 fcfa
+                                            </span>
+                                        </td>
+                                        <td>11 50 000 FCFA</td>
+
+
+                                    </tr>
+                                    <tr class="ligne-facture" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasRight" style="cursor:pointer;">
+                                        <td class="d-flex flex-column">
+                                            <span> F-2023-0112</span>
+                                            <small class="text-primary"> John Doe</small>
+                                            <span> <i class="bi bi-alarm"></i>13 mars 2023 <i
+                                                    class="bi bi-calendar-event ms-2"></i>13 mars 2023</span>
+                                        </td>
+                                        <td>
+                                            <span
+                                                class="badge bg-primary bg-opacity-50 text-primary p-2">Finalisé</span>
+                                        </td>
+                                        <td>
+                                            <span class="">
+                                                10 000,00 fcfa
+                                            </span>
+                                        </td>
+                                        <td>11 50 000 FCFA</td>
+
+
+                                    </tr>
+                                    <tr class="ligne-facture" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasRight" style="cursor:pointer;">
+                                        <td class="d-flex flex-column">
+                                            <span> F-2023-0112</span>
+                                            <small class="text-primary"> John Doe</small>
+                                            <span> <i class="bi bi-alarm"></i>13 mars 2023 <i
+                                                    class="bi bi-calendar-event ms-2"></i>13 mars 2023</span>
+                                        </td>
+                                        <td>
+                                            <span
+                                                class="badge bg-primary bg-opacity-50 text-primary p-2">Finalisé</span>
+                                        </td>
+                                        <td>
+                                            <span class="">
+                                                10 000,00 fcfa
+                                            </span>
+                                        </td>
+                                        <td>11 50 000 FCFA</td>
+
+
+                                    </tr>
+                                    <tr class="ligne-facture" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasRight" style="cursor:pointer;">
+                                        <td class="d-flex flex-column">
+                                            <span> F-2023-0112</span>
+                                            <small class="text-primary"> John Doe</small>
+                                            <span> <i class="bi bi-alarm"></i>13 mars 2023 <i
+                                                    class="bi bi-calendar-event ms-2"></i>13 mars 2023</span>
+                                        </td>
+                                        <td>
+                                            <span
+                                                class="badge bg-primary bg-opacity-50 text-primary p-2">Finalisé</span>
+                                        </td>
+                                        <td>
+                                            <span class="">
+                                                10 000,00 fcfa
+                                            </span>
+                                        </td>
+                                        <td>11 50 000 FCFA</td>
+
+
+                                    </tr>
+
+
+
+                                </tbody>
+
+
+                            </table>
+                            <div class="text-secondary text-end ">
+                                <span>Ligne par page <i class="bi bi-caret-down-fill"></i> 1-5 de 5 <i
+                                        class="bi bi-chevron-left"></i>1<i class="bi bi-chevron-right"></i></span>
+                            </div>
+               
                 </div>
+            </div>
+            </div>
             </div>
 
 
             <!-- listes de bon de commande -->
             <div class="tab-pane fade" id="commandes">
-                <div class="alert alert-info mt-3">
-                    Liste des bons de commande
-                </div>
+              
             </div>
 
 
             <!-- liste des clients -->
             <div class="tab-pane fade" id="clients">
-                <div class="alert alert-info mt-3">
-                    Liste des clients
-                </div>
+                 
+                        <div class="alert mt-3">
+                            <!-- boutton offcanvas -->
+                            <div class="">
+                                <div class="d-flex justify-content-end gap-4 flex-wrap">
+
+                                    <button type="button" class="btn primary text-white" data-bs-toggle="offcanvas"
+                                        data-bs-target="#offcanvasArticle">
+                                        <i class="bi bi-plus me-2"></i>Nouvel article
+                                    </button>
+                                    <button type="button" class="btn btn-secondary" style="background-color: #253258;">
+                                        <i class="bi bi-database-fill-check me-2"></i>Automatiser</button>
+                                </div>
+                                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasArticle"
+                                    style="min-width: 30%;">
+
+                                    <div class="offcanvas-header">
+                                        <h5 class="offcanvas-title">Créer un article</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                                    </div>
+
+                                    <div class="offcanvas-body">
+                                        <div class="bg-white rounded-3 shadow-lg py-2 p-2">
+                                            <div class="mt-2">
+                                                <label class="form-label fw-bold">
+                                                    Désignation du client <span class="text-danger">*</span>
+                                                </label>
+
+                                                <input type="text" class="form-control rounded-2"
+                                                    placeholder="Nom et Prenom ou nom de l'entreprise">
+                                            </div>
+                                            <div class="mt-2">
+                                                <label class="form-label fw-bold">
+                                                    Localisation du client <span class="text-danger">*</span>
+                                                </label>
+
+                                                <input type="text" class="form-control rounded-2"
+                                                    placeholder="Pays ou ville  du client">
+                                            </div>
+                                            <div class="mt-2">
+                                                <label class="form-label fw-bold">
+                                                    Boite postale du client <span class="text-danger">*</span>
+                                                </label>
+
+                                                <input type="text" class="form-control rounded-2"
+                                                    placeholder="Boite postale">
+                                            </div>
+                                            <div class="mt-2">
+                                                <label class="form-label fw-bold">
+                                                    Description/Notes
+                                                </label>
+                                                <textarea class="form-control rounded-2" rows="5"
+                                                    placeholder="Description de l'article"></textarea>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                    <div class="mt-3">
+                                      <div class="bg-white rounded-2 p-2 d-flex align-items-center gap-2 h-100 shadow-sm">
+                                    <i class="bi bi-search"></i>
+                                    <input type="text" placeholder="Rechercher par numéro, titre, client..."
+                                        class="form-control border-0 shadow-none disparitre">
+                                </div>
+                                </div>
+
+                                <div class="shadow bg-white p-3 mt-2 rounded-2" style="height: 570px;">
+                                    <div>
+                                        <div class="d-flex text-center">
+                                            <div class="w-50">
+                                                <p class="mb-0 bleu">Derniers clients</p>
+                                                <span class="radio mt-0 w-100" style="background-color:#1E588B;"></span>
+                                            </div>
+
+                                            <div class="w-50">
+                                                <p class="mb-0 text-secondary">Favoris</p>
+                                                <span class="radio mt-0 w-100" style="background-color:#DE4222;"></span>
+                                            </div>
+                                        </div>
+
+                                        <div class="mt-2 d-flex justify-content-between flex-wrap align-items-center">
+                                            <div>
+                                                <p class="bleu">John Doe</p>
+                                                <p class="text-secondary mb-0">john.doe@example.com</p>
+                                                <span>BP-10000 Niamey</span>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-three-dots"></i>
+                                            </div>
+                                        </div>
+                                        <div class="mt-2 d-flex justify-content-between flex-wrap align-items-center">
+                                            <div>
+                                                <p class="bleu">John Doe</p>
+                                                <p class="text-secondary mb-0">john.doe@example.com</p>
+                                                <span>BP-10000 Niamey</span>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-three-dots"></i>
+                                            </div>
+                                        </div>
+                                        <div class="mt-2 d-flex justify-content-between flex-wrap align-items-center">
+                                            <div>
+                                                <p class="bleu">John Doe</p>
+                                                <p class="text-secondary mb-0">john.doe@example.com</p>
+                                                <span>BP-10000 Niamey</span>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-three-dots"></i>
+                                            </div>
+                                        </div>
+                                        <div class="mt-2 d-flex justify-content-between flex-wrap align-items-center">
+                                            <div>
+                                                <p class="bleu">John Doe</p>
+                                                <p class="text-secondary mb-0">john.doe@example.com</p>
+                                                <span>BP-10000 Niamey</span>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-three-dots"></i>
+                                            </div>
+                                        </div>
+                                        <div class="mt-2 d-flex justify-content-between flex-wrap align-items-center">
+                                            <div>
+                                                <p class="bleu">John Doe</p>
+                                                <p class="text-secondary mb-0">john.doe@example.com</p>
+                                                <span>BP-10000 Niamey</span>
+                                            </div>
+                                            <div>
+                                                <i class="bi bi-three-dots"></i>
+                                            </div>
+                                        </div>
+
+
+
+
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                   
             </div>
 
 
             <!-- liste des fournisseurs -->
             <div class="tab-pane fade" id="fournisseurs">
-                <div class="alert alert-info mt-3">
-                    Liste des fournisseurs
-                </div>
+               
             </div>
 
 
             <!-- liste des articles -->
             <div class="tab-pane fade" id="articles">
-                <div class="alert alert-info mt-3">
-                    Liste des articles
-                </div>
+                 <div class="">
+                            <div class="d-flex justify-content-end gap-4 flex-wrap">
+
+                                <button type="button" class="btn primary text-white" data-bs-toggle="offcanvas"
+                                    data-bs-target="#offcanvasArticle">
+                                    <i class="bi bi-plus me-2"></i>Nouvel article
+                                </button>
+
+                            </div>
+                            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasArticle"
+                                style="min-width: 30%;">
+
+                                <div class="offcanvas-header">
+                                    <h5 class="offcanvas-title">Créer un article</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                                </div>
+
+                                <div class="offcanvas-body">
+                                    <div class="bg-white rounded-3 shadow-lg py-2 p-2">
+                                        <div class="mt-2">
+                                            <label class="form-label fw-bold">
+                                                Désignation du client <span class="text-danger">*</span>
+                                            </label>
+
+                                            <input type="text" class="form-control rounded-2"
+                                                placeholder="Nom et Prenom ou nom de l'entreprise">
+                                        </div>
+                                        <div class="mt-2">
+                                            <label class="form-label fw-bold">
+                                                Localisation du client <span class="text-danger">*</span>
+                                            </label>
+
+                                            <input type="text" class="form-control rounded-2"
+                                                placeholder="Pays ou ville  du client">
+                                        </div>
+                                        <div class="mt-2">
+                                            <label class="form-label fw-bold">
+                                                Boite postale du client <span class="text-danger">*</span>
+                                            </label>
+
+                                            <input type="text" class="form-control rounded-2"
+                                                placeholder="Boite postale">
+                                        </div>
+                                        <div class="mt-2">
+                                            <label class="form-label fw-bold">
+                                                Description/Notes
+                                            </label>
+                                            <textarea class="form-control rounded-2" rows="5"
+                                                placeholder="Description de l'article"></textarea>
+                                        </div>
+                                    </div>
+
+
+
+
+
+                                </div>
+                            </div>
+
+
+                            <div class="mt-3">
+                                <div class="bg-white rounded-2 p-2 d-flex align-items-center gap-2 h-100 shadow-sm">
+                                    <i class="bi bi-search"></i>
+                                    <input type="text" placeholder="Rechercher par numéro, titre, client..."
+                                        class="form-control border-0 shadow-none disparitre">
+                                </div>
+                            </div>
+
+                            <div class="card border-0 shadow-lg mt-3 ">
+                                <div class="card-body bg-transparent">
+
+                                    <div class="table-responsive table-scroll  rounded-3 table align-middle">
+                                        <table class="table align-middle mb-0" style="min-height: 50% !important;">
+
+                                            <thead class="table sticky-top pt-2">
+                                                <tr>
+                                                    <th>Désignation</th>
+                                                    <th>Type d'article</th>
+                                                    <th>Unité</th>
+                                                    <th>Prix unitaire</th>
+                                                    <th>TVA</th>
+                                                    <th class="text-end">Actions</th>
+                                                </tr>
+                                            </thead>
+
+                                            <tbody>
+
+                                                <tr class="">
+                                                    <td class="fw-semibold py-4">Forfait carte de visite</td>
+                                                    <td>Prestation de service</td>
+                                                    <td>Heure</td>
+                                                    <td>11 500,00 fcfa</td>
+                                                    <td>-</td>
+                                                    <td class="text-end">
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-pencil-fill"></i>
+                                                        </button>
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-trash-fill"></i>
+                                                        </button>
+                                                    </td>
+                                                </tr>
+
+
+                                                <tr>
+                                                    <td class="fw-semibold py-4">Waké</td>
+                                                    <td>Vente de marchandise</td>
+                                                    <td>Unité</td>
+                                                    <td>11 500,00 fcfa</td>
+                                                    <td>-</td>
+                                                    <td class="text-end">
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-pencil-fill"></i>
+                                                        </button>
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-trash-fill"></i>
+                                                        </button>
+                                                    </td>
+                                                </tr>
+
+
+                                                <tr>
+                                                    <td class="fw-semibold py-4">Forfait main</td>
+                                                    <td>Prestation Artistique</td>
+                                                    <td>Heure</td>
+                                                    <td>11 500,00 fcfa</td>
+                                                    <td>-</td>
+                                                    <td class="text-end">
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-pencil-fill"></i>
+                                                        </button>
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-trash-fill"></i>
+                                                        </button>
+                                                    </td>
+                                                </tr>
+
+
+                                                <tr>
+                                                    <td class="fw-semibold py-4">Assistance Admin</td>
+                                                    <td>Prestation de services</td>
+                                                    <td>Unité</td>
+                                                    <td>11 500,00 fcfa</td>
+                                                    <td>20%</td>
+                                                    <td class="text-end">
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-pencil-fill"></i>
+                                                        </button>
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-trash-fill"></i>
+                                                        </button>
+                                                    </td>
+                                                </tr>
+
+
+                                                <tr>
+                                                    <td class="fw-semibold py-4">Template de site web</td>
+                                                    <td>Prestation de services</td>
+                                                    <td>Unité</td>
+                                                    <td>11 500,00 fcfa</td>
+                                                    <td>15%</td>
+                                                    <td class="text-end">
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-pencil-fill"></i>
+                                                        </button>
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-trash-fill"></i>
+                                                        </button>
+                                                    </td>
+                                                </tr>
+
+
+                                                <tr>
+                                                    <td class="fw-semibold py-4">Développement web</td>
+                                                    <td>Prestation de services</td>
+                                                    <td>Unité</td>
+                                                    <td>11 500,00 fcfa</td>
+                                                    <td>20%</td>
+                                                    <td class="text-end">
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-pencil-fill"></i>
+                                                        </button>
+                                                        <button class="btn btn-link text-dark p-1">
+                                                            <i class="bi bi-trash-fill"></i>
+                                                        </button>
+                                                    </td>
+                                                </tr>
+
+
+                                            </tbody>
+
+                                        </table>
+                                    </div>
+                                    <div class="text-secondary text-end ">
+                                        <span>Ligne par page <i class="bi bi-caret-down-fill"></i> 1-5 de 5 <i
+                                                class="bi bi-chevron-left"></i>1<i class="bi bi-chevron-right"></i></span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
             </div>
 
-    </div>
+  
 
     </div>
 
 
 
-
+</div>
+</div>
 
     </main>
     </div>

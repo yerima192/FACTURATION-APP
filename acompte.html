@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACTURATION-APP</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+    <div class="container-fluid p-0">
+        <div class="text-primary1 fw-bolder d-flex justify-content-between flex-wrap p-2 shadow-sm">
+            <h4>Acompte</h4>
+            <div>
+                <a href="./facturation.html"><i class="bi bi-x-circle-fill fs-4 text-primary1"></i></a>
+            </div>
+        </div>
+        <div class="couleur-compte">
+            <div class="text-end p-2 flex-wrap">
+
+                <button type="button" class="btn primary text-white mt-2"><i
+                        class="bi bi-wrench-adjustable me-2"></i>Configurer</button>
+            </div>
+
+            <!-- les cards cards  -->
+            <div class="row g-4 p-2">
+                <div class="col-12 col-lg-7">
+                    <div class="bg-white p-2 shadow rounded-4 py-3">
+                        <h5 class="text-secondary">En relation avec</h5>
+                        <div class="d-flex justify-content-between flex-wrap">
+                            <div>
+                                <h5 class="mb-0 fw-bold">D-2023-0112</h5>
+                                <small class="mb-0">Nom du client</small class="mb-0">
+
+                                <p> <i class="bi bi-alarm"></i>13 mars 2023 <i class="bi bi-calendar-event ms-2"></i>13
+                                    mars 2023</p>
+                            </div>
+                            <div>
+                                <span class="badge bg-primary bg-opacity-25 text-primary p-2">Finalisé</span>
+                                <span class="fw-bold">10 000 fcfa TTC</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="bg-white p-2 shadow rounded-4 py-3 mt-3">
+                        <h5 class="text-secondary">Montant de l'acompte</h5>
+                        <div class="border-primary border p-2 rounded-4">
+
+                            <!-- Désignation + Référence -->
+                            <div class="row g-3 mt-4">
+
+                                <div class="col-12 col-lg-6">
+                                    <label class="form-label fw-bold">
+                                        Calculer en <span class="text-danger">*</span>
+                                    </label>
+
+                                    <input type="text" class="form-control rounded-2" placeholder="0%">
+                                </div>
+                                <div class="col-12 col-lg-6">
+                                    <label class="form-label fw-bold">
+                                        Montant total HT <span class="text-danger">*</span>
+                                    </label>
+
+                                    <input type="text" class="form-control rounded-2" placeholder="00">
+                                </div>
+
+
+
+                            </div>
+
+
+                            <div class="row mt-2">
+                                <div class="col-12 col-lg-4 text-center col-md-4">
+                                    <p class="text-secondary mb-0" style="font-size: 13px;">Total à facturer</p>
+                                    <span class="fw-bold">10 000 FCFA <sup style="font-size: 10px;">HT</sup></span>
+                                </div>
+                                <div class="col-12 col-lg-4 text-center col-md-4">
+                                    <p class="text-secondary mb-0" style="font-size: 13px;">Total à facturer</p>
+                                    <span class="fw-bold">10 000 FCFA <sup style="font-size: 10px;">HT</sup></span>
+                                </div>
+                                <div class="col-12 col-lg-4 text-center col-md-4">
+                                    <p class="text-secondary mb-0" style="font-size: 13px;">Total à facturer</p>
+                                    <span class="fw-bold">10 000 FCFA <sup style="font-size: 10px;">HT</sup></span>
+                                </div>
+                            </div>
+
+                            <!-- Description -->
+                            <div class="mt-4">
+                                <label class="form-label fw-bold">
+                                   Désignation
+                                </label>
+
+                                <textarea class="form-control rounded-2" rows="5"
+                                    placeholder="Désignation de l'article"></textarea>
+                            </div>
+
+                            <!-- Type d'article -->
+
+
+                        </div>
+
+                    </div>
+
+                    <div class="mt-3 ">
+                        <a href="#" class="text-decoration-none text-start">
+                            <button type="button"
+                                class="btn bg-white shadow-lg rounded-3 w-100 text-primary fw-bold text-start"><i
+                                    class="bi bi-plus fs-5 fw-bold"></i>Ajouter un article</button>
+                        </a>
+                    </div>
+                    <div class="mt-3 bg-white p-2 shadow-lg rounded-3">
+                        <div class="py-2">
+                            <h5 class="text-secondary">Date d'émission</h5>
+                            <label class="form-label fw-bold">
+                                Veuillez entrer une date d'émission
+                            </label>
+
+                            <input type="text" class="form-control rounded-2" placeholder="00/00/000">
+                            <small class="text-secondary">Date d'émission le 00/00/0000</small>
+                        </div>
+
+                    </div>
+                    <div class="mt-3 bg-white p-2 shadow-lg rounded-3">
+                        <div class="py-2">
+                            <h5 class="text-secondary">Validité</h5>
+                            <label class="form-label fw-bold">
+                                Veuillez entrer une date limite
+                            </label>
+
+                            <input type="text" class="form-control rounded-2" placeholder="00/00/000">
+                            <small class="text-secondary">Valable jusqu'au 00/00/0000 </small>
+                        </div>
+
+                    </div>
+                    <div class="mt-3 bg-white p-2 shadow-lg rounded-3">
+                        <div class="py-2 row">
+                            <div class="col-12 col-lg-9">
+                                <h5 class="text-secondary">Langue</h5>
+                                <h6 class="fw-bold">Sélectionner une langue</h6>
+                                <small>Langue actuelle : Français</small>
+                            </div>
+                            <div class="col-12 col-lg-3">
+                                <select class="form-select" id="inputGroupSelect01">
+                                    <option selected>Français</option>
+                                    <option value="1">anglais</option>
+                                    <option value="2">zarma</option>
+                                    <option value="3">haoussa</option>
+                                </select>
+                            </div>
+
+
+
+                        </div>
+
+                    </div>
+                    <div class="mt-3 bg-white p-2 shadow-lg rounded-3">
+                        <div class="py-2 row">
+                            <div class="col-12 col-lg-9">
+                                <h5 class="text-secondary">Devise</h5>
+                                <h6 class="fw-bold">Modifier la devise</h6>
+                                <small>Devise actuelle : FCFA</small>
+                            </div>
+                            <div class="col-12 col-lg-3">
+                                <select class="form-select" id="inputGroupSelect01">
+                                    <option selected>FCFA</option>
+                                    <option value="1">Euro</option>
+
+                                </select>
+                            </div>
+
+
+
+                        </div>
+
+                    </div>
+                    <div class="mt-3 bg-white p-2 shadow-lg rounded-3">
+                        <div class="py-2 row">
+                            <div class="col-12 col-lg-7   col-md-6">
+                                <h5 class="text-secondary">Pièces Jointes</h5>
+                                <h6 class="fw-bold">Ajouter des documents</h6>
+                            </div>
+                            <div class="col-12 col-lg-5  col-md-6 text-end">
+                                <button type="button"
+                                    class="btn bg-primary text-white rounded-3 w-75 text-primary fw-bold text-start"><i
+                                        class="bi bi-plus fs-5 fw-bold"></i>Ajouter un document</button>
+                            </div>
+
+                        </div>
+                        <div class="border border-2 py-4 border-black text-center rounded-3">
+                            <i class="bi bi-file-earmark text-center fs-5"></i>
+                            <button type="button"
+                                class="btn bg-transparentrounded-3  text-primary fw-bold text-black "><i
+                                    class="bi bi-plus fs-5 fw-bold text-nowrap"></i>Ajouter un document</button>
+                        </div>
+                        <div class="text-center">
+                            <span class="text-center">Aucun document ajouté pour l'instant</span>
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+                <!-- partie deux -->
+                <div class="col-12 col-lg-5">
+                    <div class=" shadow-lg bg-white p-3 rounded-3 mt-4">
+                        <div class="d-flex justify-content-between py-3 text-center">
+
+                            <!-- logo image -->
+                            <div>
+                                <h1 class="text-primary1">LOGO</h1>
+                            </div>
+                            <div>
+                                <h5 class="text-primary fw-bold">Facture</h5>
+                                <p class="mb-0 fw-bold">Nom du client</p>
+                                <span>Boite postale et ville du client</span>
+                                <p class="mb-0">Localisation du client</p>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="mt-2 d-flex justify-content-between flex-wrap">
+                            <div>
+                                <h5 class="fw-bold">Nom du prestataire</h5>
+                                <p class="mb-0">Boite postale et ville du prestataire</p>
+                                <p class="mb-0">Localisation du prestataire</p>
+                                <p class="mb-0">Numéro de tel prestataire</p>
+                                <p class="mb-0">Email du prestataire</p>
+                            </div>
+
+                            <div>
+                                <div>
+                                    <span>N° du document</span>
+                                    <span>000000</span>
+                                </div>
+                                <div>
+                                    <span>Date d'émission</span>
+                                    <span>00-00-2025</span>
+                                </div>
+                                <div>
+                                    <span>Date de validité</span>
+                                    <span>00-00-2025</span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="table table-bordered align-middle mb-0 py-3" style="min-width:1200px;">
+                                <thead class="table- ">
+                                    <tr>
+                                        <th class="text-primary">#</th>
+                                        <th class="text-primary">Désignation et description</th>
+                                        <th class="text-primary">Unité</th>
+                                        <th class="text-primary">Quantité</th>
+                                        <th class="text-primary">Prix u. HT</th>
+                                        <th class="text-primary">TVA</th>
+                                        <th class="text-primary">Montant HT</th>
+                                        <th class="text-primary">Montant TVA</th>
+                                        <th class="text-primary">Montant TTC</th>
+
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+
+                                        <td>
+                                            <strong>Désignation</strong><br>
+                                            Description de l'article<br>
+                                            paragraphe 1<br>
+                                            paragraphe 2
+                                        </td>
+
+                                        <td>Unité</td>
+                                        <td>0</td>
+                                        <td>1000</td>
+                                        <td>00%</td>
+                                        <td>000000</td>
+                                        <td>000000</td>
+                                        <td>000000</td>
+
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <hr>
+                        <hr class="mt-2 bg-primary border-primary border-1">
+
+                        <div class="mt-3 d-flex justify-content-between flex-wrap">
+                            <div class="w-50">
+                                <p class="mb-0 fw-bold">Délai de paiement</p>
+                                <small>30 jours</small>
+                                <p class="mb-0 fw-bold">Moyen de paiement</p>
+                                <span>Virement bancaire</span>
+                            </div>
+                            <div class="d-flex justify-content-between  w-50">
+                                <div>
+                                    <p>Total HT</p>
+                                    <p>TVA</p>
+                                    <p>Total TTC</p>
+                                </div>
+                                <div>
+                                    <p>10000</p>
+                                    <p>2000</p>
+                                    <p>12000</p>
+                                </div>
+
+                            </div>
+                          
+                        </div>
+                    </div>
+                  
+                </div>
+            </div>
+
+
+
+
+
+
+
+
+        </div>
+
+    </div>
+
+    <div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
